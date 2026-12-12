@@ -5,9 +5,12 @@
 | 필요한 변화 | 우선 시험할 수단 | 확인할 차이 |
 |---|---|---|
 | 저역의 길이·음정 | Retro Synth, Sampler 또는 웨이브테이블 신시사이저 | 릴리스가 다음 킥까지 이어지는지, 첫 음과 레가토의 위상이 달라지는지, 모노에서 바디가 남는지 |
-| 보컬 뒤 공간 | ChromaVerb, Space Designer 또는 리버브 AU | 보조 버스에 쓸 때 원음 중복, 프리딜레이와 다음 자음, 리버브 저역 |
+| 보컬 뒤 공간 | ValhallaVintageVerb, FabFilter Pro-R, ChromaVerb 또는 Space Designer | 보조 버스에 쓸 때 원음 중복, 프리딜레이와 다음 자음, 리버브 저역 |
 | 리듬을 채우는 딜레이 | Stereo Delay 또는 테이프 딜레이 | 다음 가사를 가리면 피드백을 줄이거나 문장 끝의 센드만 올린다 |
-| 보컬과 악기 분리 | Channel EQ, Compressor 또는 다이내믹 EQ | 소스 자체의 공진과 두 파트가 만날 때만 생기는 충돌을 구분한다 |
+| 보컬 음정 | Auto-Tune Artist, Flex Pitch | 단선율의 음역, 실제 음계, Retune Speed, Humanize와 긴 음의 진입을 확인한다 |
+| 치찰음과 다이내믹 | FabFilter Pro-DS, Pro-C 2, DeEsser 2 또는 Compressor | 감지 대역, 감쇠량, 메이크업과 전후 음량을 비교한다 |
+| 보컬과 악기 분리 | Pro-Q 3, Pro-MB, Channel EQ | 소스 자체의 공진과 두 파트가 만날 때만 생기는 충돌을 구분한다 |
+| 마스터 출력 | 필요한 Ozone 모듈, Pro-L 2 또는 Adaptive Limiter | 위상 상관도, 리미터 감쇠, 트루 피크와 실제 출력 레벨을 대조한다 |
 | 소형 스피커에서 베이스 존재감 | Overdrive 또는 멀티밴드 새추레이션 | 원본 대비 출력 레벨을 맞추고 배음 증가와 저역 손실을 별도로 확인한다 |
 | 트랜지언트·폭 | Enveloper, Direction Mixer 또는 스테레오 이미저 | 강박 어택과 모노 합산 손실을 함께 비교한다 |
 

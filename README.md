@@ -13,6 +13,7 @@ A Korean-language Codex skill for Logic Pro on macOS, with local tools for MIDI 
 | 작업 | 동작 |
 |---|---|
 | [세션 점검](skills/logic-pro-producer/references/logic-computer-use.md) | 같은 이름의 트랙을 번호와 채널로 구분하고 페이더의 dB 표시와 인서트 상태를 확인합니다. |
+| [BlackHole 재생음 청취](skills/logic-pro-producer/references/blackhole.md) | Logic의 출력을 짧게 듣고 벌스 전환과 훅을 비교합니다. 최종 파일은 Logic에서 바운스해 전곡을 검수합니다. |
 | [작곡](skills/logic-pro-producer/references/composition.md) · [편곡](skills/logic-pro-producer/references/arrangement.md) | JSON 악보를 파트별로 편집할 수 있는 타입 1 MIDI로 변환합니다. |
 | [악기 선택](skills/logic-pro-producer/references/sound-design.md) · [보컬](skills/logic-pro-producer/references/vocal-production.md) | 설치된 AUv2 후보를 살피고 튜닝, 리드와 더블, 공간계 처리 순서를 정합니다. |
 | [믹스 비교](skills/logic-pro-producer/references/mixing.md) | 두 음원의 구간을 지정해 음량과 대역 분포를 비교하고 음량을 맞춘 WAV 사본을 만듭니다. |
@@ -44,6 +45,14 @@ fi
 ```
 
 새 Codex 대화에서 `$logic-pro-producer`를 호출하세요. 실행 전에 [스킬 지침](skills/logic-pro-producer/SKILL.md)을 검토할 수 있습니다. 악보와 파일 도구는 아래처럼 독립적으로도 실행할 수 있습니다.
+
+## Logic에서 믹스하고 BlackHole로 듣기
+
+> `$logic-pro-producer Logic 출력을 BlackHole 2ch로 연결했어. 벌스에서 훅으로 넘어가는 부분을 들어 보고 사본에서 보컬의 거리감과 음량을 맞춰 줘. Logic 안에서 믹스와 마스터링을 마치고 최종 바운스도 확인해 줘.`
+
+이 작업에는 BlackHole 2ch, AVFoundation을 지원하는 FFmpeg, 오디오 입력을 실제로 들을 수 있는 도구가 필요합니다. [청취 절차](skills/logic-pro-producer/references/blackhole.md)의 보조 스크립트는 사용자가 연결한 장치에서 짧은 임시 사본을 만듭니다. 장치가 없거나 이름이 모호하면 중단합니다. 기본 마이크를 사용하거나 시스템 출력을 바꾸지 않습니다.
+
+믹스와 마스터링은 Logic의 리전, 믹서, Audio Units와 Stereo Out에서 진행합니다. BlackHole은 청취에만 사용합니다. 아래의 독립 파일 분석 도구는 별도 검수가 필요한 경우에 사용할 수 있습니다.
 
 ## 두 마디 MIDI로 시작하기
 

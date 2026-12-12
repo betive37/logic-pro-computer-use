@@ -1,11 +1,20 @@
 ---
 name: logic-pro-producer
-description: "Use for making music in Logic Pro on macOS through Computer Use, creating editable multitrack MIDI, reading a Korean Logic session, working with AU plug-ins, comparing reference tracks, mixing vocals and instruments, mastering, and checking bounces. 로직 프로 작곡·편곡, 미디 생성, 보컬 튠과 믹싱, 마스터링, 레퍼런스 비교, 스템과 바운스 검수에 사용한다. 음악 이론만 묻는 경우에는 실행 도구가 필요하지 않다."
+description: "Use for making music in Logic Pro on macOS through Computer Use, creating editable multitrack MIDI, reading a Korean Logic session, working with AU plug-ins, monitoring playback via BlackHole, comparing reference tracks, mixing vocals and instruments, mastering, and checking bounces. 로직 프로 작곡·편곡, 미디 생성, 블랙홀 재생음 청취, 보컬 튠과 믹싱, 마스터링, 레퍼런스 비교, 스템과 바운스 검수에 사용한다. 음악 이론만 묻는 경우에는 실행 도구가 필요하지 않다."
 ---
 
 # Logic Pro Producer
 
 사용자가 원하는 **음악적 변화와 결과물**을 먼저 정한다. 이미 정해진 장르, 레퍼런스, 남길 테이크와 편집 범위를 유지한다. 질문에는 답하고, 실행을 요청받으면 가능한 작업을 직접 수행하고 확인한다. 파일 분석만 필요할 때는 Logic을 열지 않는다.
+
+## Logic에서 믹스와 마스터링 진행하기
+
+1. 프로젝트 작업은 원본을 보존한 사본에서 녹음 리전, 트랙과 필요한 버스, Stereo Out 순으로 진행한다. 사용자가 지정한 가이드와 제외 트랙은 합산하지 않는다. 기존 플러그인을 무시하라는 요청에는 사본에서 기존 처리를 제거하거나 바이패스하고 새 체인을 설계한다.
+2. [믹스와 계측](references/mixing.md)을 확인하고, 보컬이 있으면 [무음 편집과 튠](references/vocal-production.md)을 점검한다. 사용자의 선호와 설치 상태에 맞춰 [Logic 내장 이펙트와 서드파티 AU](references/sound-design.md)를 선택한다. 인서트, 센드, 페이더, 팬, 오토메이션은 수정할 수 있게 남긴다.
+3. 사용자가 BlackHole 청취를 요청하거나 해당 프로젝트의 재생음을 듣도록 연결해 준 경우 [BlackHole 청취 절차](references/blackhole.md)를 따른다. 전환부와 훅을 듣고 Logic에서 수정한 뒤 같은 구간을 다시 듣는다.
+4. 믹스를 확인한 뒤 [마스터링과 출력 검증](references/mastering.md)을 진행한다. 저장 전 활성 체인과 대표 설정, 라우팅, 솔로·음소거, 출력 형식, 곡의 양 끝을 다시 확인한다. 최종 Logic 바운스의 전곡 청취와 계측 결과를 구분한다.
+
+Logic 전용 요청에서는 신호 처리, 계측, 납품 파일 생성을 모두 Logic에서 한다. Logic 안의 AU와 오프라인 바운스를 사용할 수 있다. 외부 캡처·형식 변환은 허용된 청취용 임시 사본에 한정한다. 가공한 스템이나 마스터 프린트를 재삽입해 작업을 대체하지 않는다. 편집기가 막히면 Logic의 컨트롤 보기나 믹서 등 다른 경로를 시도하고 확인하지 못한 설정은 명시한다.
 
 ## 필요한 부분만 읽기
 
