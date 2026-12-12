@@ -1,0 +1,4 @@
+interface:
+  display_name: "Logic Pro Producer"
+  short_description: "Logic Pro에서 작곡·미디 편곡·믹싱·마스터링과 바운스 검증"
+  default_prompt: "$logic-pro-producer 현재 Logic 프로젝트를 변경 없이 점검하고 다음 작업을 제안해 줘."

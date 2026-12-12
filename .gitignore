@@ -1,0 +1,40 @@
+# Local environments, caches and credentials
+.DS_Store
+._*
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.env*
+*.pem
+*.key
+*.log
+.idea/
+.vscode/
+
+# Sessions, recordings, exports and local reports
+*.logicx
+*.logic
+*.band
+*.wav
+*.aif
+*.aiff
+*.caf
+*.mp3
+*.m4a
+*.flac
+*.ogg
+*.mid
+*.midi
+*.mov
+*.mp4
+*.zip
+*.json
+!skills/logic-pro-producer/assets/two-bars.json
+Bounces/
+Audio Files/
+out/
+exports/
+reports/
